@@ -12,7 +12,7 @@ on:
   merge_group:
 
 env:
-  LIBPROJ_VERSION: 9.9.0
+  LIBPROJ_VERSION: 9.9.1
   MAIN_IMAGE_NAME: libproj-builder
 
 jobs:
